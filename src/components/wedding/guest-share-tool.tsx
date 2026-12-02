@@ -160,9 +160,9 @@ export function GuestShareTool({
     <div className="sebar-shell">
       <header className="sebar-header">
         <div className="sebar-header-inner">
-          <Link href="/" className="sebar-brand" aria-label="Vowara">
+          <Link href="/" className="sebar-brand" aria-label="Temuarsa">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/portal/vowara-logo-light.png" alt="Vowara" className="sebar-logo" />
+            <img src="/portal/temuarsa-logo-light.png" alt="Temuarsa" className="sebar-logo" />
           </Link>
           <div className="sebar-header-actions">
             <Link href={'/' + slug} target="_blank" className="sebar-open-btn">

@@ -45,9 +45,9 @@ export default async function AdminLoginPage({
   return (
     <main className="login">
       <form action={login} className="panel stack">
-        <Link href="/" className="login-brand" aria-label="Vowara">
+        <Link href="/" className="login-brand" aria-label="Temuarsa">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/portal/vowara-logo.png" alt="Vowara" className="login-logo" />
+          <img src="/portal/temuarsa-logo.png" alt="Temuarsa" className="login-logo" />
         </Link>
         <h1>Masuk ke portal admin</h1>
         {!configured && <p className="notice">Koneksi MySQL belum dikonfigurasi.</p>}

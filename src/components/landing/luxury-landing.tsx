@@ -310,19 +310,19 @@ export function LuxuryLanding() {
         <div className="rw-curtain-mark">
           <span className="rw-curtain-line" />
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/portal/vowara-logo-light.png" alt="Vowara" className="rw-curtain-logo" />
+          <img src="/portal/temuarsa-logo-light.png" alt="Temuarsa" className="rw-curtain-logo" />
           <span className="rw-curtain-line" />
         </div>
       </div>
 
       {/* Transparent-over-Hero Fixed Header -> Solid Primary Red (#B91C2C) After Hero */}
       <header className={'rw-header' + (headerSolid ? ' scrolled' : '')}>
-        <Link href="/" className="rw-brand" aria-label="Vowara Beranda">
+        <Link href="/" className="rw-brand" aria-label="Temuarsa Beranda">
           <span className="rw-brand-logo-wrap">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/portal/vowara-logo.png" alt="Vowara" className="rw-brand-logo color" />
+            <img src="/portal/temuarsa-logo.png" alt="Temuarsa" className="rw-brand-logo color" />
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/portal/vowara-logo-light.png" alt="" aria-hidden="true" className="rw-brand-logo light" />
+            <img src="/portal/temuarsa-logo-light.png" alt="" aria-hidden="true" className="rw-brand-logo light" />
           </span>
         </Link>
 
@@ -538,11 +538,11 @@ export function LuxuryLanding() {
 
       <footer className="rw-footer">
         <div className="rw-footer-inner">
-          <Link href="/" className="rw-brand" aria-label="Vowara">
+          <Link href="/" className="rw-brand" aria-label="Temuarsa">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/portal/vowara-logo.png" alt="Vowara" className="rw-brand-logo small" />
+            <img src="/portal/temuarsa-logo.png" alt="Temuarsa" className="rw-brand-logo small" />
           </Link>
-          <small>© 2026 Vowara · Koleksi Undangan Pernikahan Digital</small>
+          <small>© 2026 Temuarsa · Koleksi Undangan Pernikahan Digital</small>
         </div>
       </footer>
 

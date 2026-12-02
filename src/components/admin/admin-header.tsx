@@ -43,7 +43,7 @@ export function AdminHeader({
         </button>
 
         <nav className="admin-breadcrumb" aria-label="Breadcrumb">
-          <Link href="/admin/dashboard" className="admin-crumb-root">Vowara Console</Link>
+          <Link href="/admin/dashboard" className="admin-crumb-root">Temuarsa Console</Link>
           <ChevronRight size={14} className="admin-crumb-sep" aria-hidden="true" />
           {crumb.detail ? (
             <>

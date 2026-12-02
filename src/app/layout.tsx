@@ -20,9 +20,9 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://vowara.netlify.app'),
-  title: { default: 'Vowara', template: '%s · Vowara' },
-  description: 'Vowara — Katalog dan studio undangan pernikahan digital premium.',
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://temuarsa.vercel.app'),
+  title: { default: 'Temuarsa', template: '%s · Temuarsa' },
+  description: 'Temuarsa — Katalog dan studio undangan pernikahan digital premium.',
 }
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

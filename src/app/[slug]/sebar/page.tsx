@@ -20,7 +20,7 @@ export default async function GuestSharePage({
   const invitation = await publishedInvitation(slug)
   if (!invitation) notFound()
 
-  const fallbackOrigin = process.env.NEXT_PUBLIC_SITE_URL || 'https://vowara.netlify.app'
+  const fallbackOrigin = process.env.NEXT_PUBLIC_SITE_URL || 'https://temuarsa.vercel.app'
 
   return (
     <GuestShareTool

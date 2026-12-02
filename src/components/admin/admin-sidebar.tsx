@@ -27,9 +27,9 @@ export function AdminSidebar({
     <aside className="studio-sidebar">
       <div className="studio-sidebar-top">
         <div className="studio-brand-zone">
-          <Link className="studio-brand" href="/admin/dashboard" aria-label="Vowara Admin Portal" onClick={onNavigate}>
+          <Link className="studio-brand" href="/admin/dashboard" aria-label="Temuarsa Admin Portal" onClick={onNavigate}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/portal/vowara-logo-light.png" alt="Vowara" className="studio-brand-logo" />
+            <img src="/portal/temuarsa-logo-light.png" alt="Temuarsa" className="studio-brand-logo" />
           </Link>
         </div>
 
