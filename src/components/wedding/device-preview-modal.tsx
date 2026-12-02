@@ -53,7 +53,11 @@ export function DevicePreviewModal({
   const baseDetails = normalizeDetails(invitation.details)
   const [device, setDevice] = useState<PreviewDevice>(initialDevice)
   const [revision, setRevision] = useState(0)
-  const [simOpen, setSimOpen] = useState(allowSimulation)
+  const [simOpen, setSimOpen] = useState(() => {
+    if (!allowSimulation) return false
+    if (typeof window !== 'undefined' && window.innerWidth <= 900) return false
+    return true
+  })
   const [simGroom, setSimGroom] = useState(invitation.groom)
   const [simBride, setSimBride] = useState(invitation.bride)
   const [simGroomFull, setSimGroomFull] = useState(baseDetails.groom_full_name)
@@ -138,10 +142,11 @@ export function DevicePreviewModal({
   const effectiveGuest = allowSimulation ? simGuest : guest
 
   const spec = DEVICES[device]
-  const paddingX = device === 'full' ? 0 : 40
-  const paddingY = device === 'full' ? 0 : 40
-  const availW = Math.max(260, stageSize.width - paddingX)
-  const availH = Math.max(300, stageSize.height - paddingY)
+  const isCompactStage = stageSize.width <= 640
+  const paddingX = device === 'full' ? 0 : isCompactStage ? 16 : 40
+  const paddingY = device === 'full' ? 0 : isCompactStage ? 16 : 40
+  const availW = Math.max(240, stageSize.width - paddingX)
+  const availH = Math.max(280, stageSize.height - paddingY)
 
   const scale = spec.width && spec.height
     ? Math.min(1, availW / spec.width, availH / spec.height)
@@ -186,11 +191,11 @@ export function DevicePreviewModal({
             {allowSimulation && (
               <button
                 type="button"
-                className={'dp-action-btn' + (simOpen ? ' active-toggle' : '')}
+                className={'dp-action-btn dp-sim-toggle-btn' + (simOpen ? ' active-toggle' : '')}
                 onClick={() => setSimOpen((v) => !v)}
               >
                 <SlidersHorizontal size={14} aria-hidden="true" />
-                <span>{simOpen ? 'Sembunyikan Simulasi' : 'Ubah Nama & Font'}</span>
+                <span>{simOpen ? 'Tutup Form' : 'Ubah Nama & Font'}</span>
               </button>
             )}
             <button
@@ -294,6 +299,16 @@ export function DevicePreviewModal({
                     <input value={simVenue} maxLength={140} onChange={(e) => setSimVenue(e.target.value)} />
                   </label>
                 </div>
+              </div>
+
+              <div className="dp-sim-mobile-foot">
+                <button
+                  type="button"
+                  className="primary-red dp-sim-apply-btn"
+                  onClick={() => setSimOpen(false)}
+                >
+                  Lihat Hasil Preview
+                </button>
               </div>
             </aside>
           )}

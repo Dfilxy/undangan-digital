@@ -883,10 +883,11 @@ audio, progress { max-width: 100%; width: 100%; }
   width: 100%;
   min-height: auto;
   display: grid;
+  justify-content: start;
   justify-items: start;
   text-align: left;
   gap: .14rem;
-  padding: .55rem .72rem;
+  padding: .55rem .78rem;
   border-radius: 6px;
   background: var(--brand-white);
   border: 1px solid var(--brand-soft-gold);
@@ -921,6 +922,16 @@ audio, progress { max-width: 100%; width: 100%; }
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: .58rem;
+}
+.dp-sim-mobile-foot {
+  display: none;
+}
+.dp-sim-apply-btn {
+  width: 100%;
+}
+
+.dp-workspace {
+  position: relative;
 }
 
 .dp-stage {
@@ -3021,14 +3032,62 @@ audio, progress { max-width: 100%; width: 100%; }
   .rw-nav-link { font-size: .79rem; }
 }
 @media (max-width: 900px) {
+  .dp-bar {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "left right"
+      "switcher switcher";
+    gap: .45rem .5rem;
+    padding: .55rem .75rem;
+  }
+  .dp-bar-left { grid-area: left; gap: .38rem; }
+  .dp-bar-right { grid-area: right; justify-content: flex-end; gap: .35rem; flex-wrap: nowrap; }
+  .dp-switcher {
+    grid-area: switcher;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .dp-device-btn {
+    width: 100%;
+    min-height: 1.95rem;
+    padding: .25rem .3rem;
+    font-size: .74rem;
+    gap: .28rem;
+  }
+  .dp-action-btn, .dp-close-btn {
+    min-height: 2rem;
+    padding: .28rem .58rem;
+    font-size: .74rem;
+  }
+  .dp-dim-pill { display: none; }
   .dp-workspace.with-sim {
-    grid-template-columns: 1fr;
-    grid-template-rows: minmax(11rem, 42%) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr);
   }
   .dp-sim-panel {
+    position: absolute;
+    inset: 0;
+    z-index: 20;
     border-right: 0;
-    border-bottom: 1px solid var(--brand-soft-gold);
+    box-shadow: 0 12px 32px rgba(38, 38, 38, .22);
   }
+  .dp-sim-mobile-foot {
+    display: block;
+    padding: .75rem 1rem;
+    background: var(--brand-white);
+    border-top: 1px solid var(--brand-soft-gold);
+    flex-shrink: 0;
+  }
+  .dp-stage {
+    padding: .65rem;
+  }
+}
+@media (max-width: 520px) {
+  .dp-title { font-size: .84rem; }
+  .dp-action-btn:not(.dp-sim-toggle-btn) span { display: none; }
+  .dp-close-btn span { display: none; }
+  .dp-sim-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 860px) {
   .rw-metric { border-right: 0; }
