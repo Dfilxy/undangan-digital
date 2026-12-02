@@ -349,7 +349,7 @@ export function DevicePreviewModal({
                     <div className="dp-browser-chrome" aria-hidden="true">
                       <span /><span /><span />
                       <div className="dp-browser-url">
-                        vowstudio.local/{effectiveInvitation.slug || 'simulasi-undangan'}
+                        vowara.netlify.app/{effectiveInvitation.slug || 'simulasi-undangan'}
                       </div>
                     </div>
                   )}
